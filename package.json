@@ -8,8 +8,11 @@
     "meta-ads-mcp": "build/index.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node scripts/build-esbuild.mjs",
+    "build:tsc": "node --max-old-space-size=8192 ./node_modules/typescript/bin/tsc",
     "dev": "tsx src/index.ts",
+    "dev:http": "tsx src/http-server.ts",
+    "start:http": "node build/http-server.js",
     "dev:vercel": "vercel dev",
     "test": "jest",
     "test:tools": "tsx test-tools.js",
@@ -50,6 +53,7 @@
     "@types/node": "^20.19.28",
     "@typescript-eslint/eslint-plugin": "^8.52.0",
     "@typescript-eslint/parser": "^8.52.0",
+    "esbuild": "^0.24.2",
     "eslint": "^9.39.2",
     "jest": "^29.7.0",
     "ts-jest": "^29.4.6",

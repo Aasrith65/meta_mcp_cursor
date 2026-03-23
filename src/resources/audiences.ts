@@ -23,7 +23,6 @@ export function registerAudienceResources(
               "name",
               "description",
               "subtype",
-              "approximate_count",
               "data_source",
               "retention_days",
               "creation_time",
@@ -172,7 +171,6 @@ export function registerAudienceResources(
               "id",
               "name",
               "subtype",
-              "approximate_count",
               "creation_time",
             ],
           }
@@ -380,11 +378,10 @@ export function registerAudienceResources(
             limit: 100,
             fields: [
               "id",
-              "name",
-              "subtype",
-              "approximate_count",
-              "creation_time",
-              "operation_status",
+"name",
+            "subtype",
+            "creation_time",
+            "operation_status",
               "retention_days",
             ],
           }

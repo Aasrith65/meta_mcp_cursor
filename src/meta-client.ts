@@ -488,7 +488,7 @@ export class MetaApiClient {
     const queryParams: Record<string, any> = {
       fields:
         fields?.join(",") ||
-        "id,name,description,subtype,approximate_count,data_source,retention_days,creation_time,operation_status",
+        "id,name,description,subtype,data_source,retention_days,creation_time,operation_status",
       ...paginationParams,
     };
 
@@ -829,7 +829,7 @@ export class MetaApiClient {
   async getCustomAudience(audienceId: string): Promise<CustomAudience> {
     const queryParams = {
       fields:
-        "id,name,description,approximate_count,delivery_status,operation_status",
+        "id,name,description,delivery_status,operation_status",
     };
 
     const query = this.buildQueryString(queryParams);
